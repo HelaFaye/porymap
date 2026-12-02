@@ -72,5 +72,6 @@ Porymap is a desktop map editor for Generation III Pokémon decompilation projec
 - Build with the documented Qt/qmake toolchain and run the existing CI checks. For a data change that must be proven in-game, load the resulting project/ROM in a reliable GBA emulator such as mGBA and identify the exact game revision; the editor test alone does not prove gameplay behavior.
 
 ## Upstream/dependency scope
+Verified GitHub fork metadata: parent/source repository is `huderlem/porymap`.
 
 Review upstream Porymap as well as pokeemerald, pokefirered, and pokeruby format/data changes because this editor targets multiple decompilation projects.
